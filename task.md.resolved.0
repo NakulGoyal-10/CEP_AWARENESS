@@ -1,0 +1,17 @@
+# Cyber Safety Platform Implementation Tasks
+
+- [ ] Project Setup
+  - [ ] Initialize Vite + React project.
+  - [ ] Install dependencies (e.g., `react-router-dom`, `lucide-react` or `phosphor-react` for icons).
+- [ ] Core Design System & i18n
+  - [ ] Setup translation context/dictionary (English + Hindi).
+  - [ ] Implement responsive UI layout structure (Header, Footer, Main).
+  - [ ] Add global CSS (Vanilla) with aesthetic, high-contrast, soft-UI modern styling.
+- [ ] Implement Application Routes
+  - [ ] `/` (Home): Banner, quick links, helpline integration.
+  - [ ] `/learn`: Topic cards (UPI fraud, Fake calls, Passwords) with detailed views.
+  - [ ] `/quiz`: Interactive questions with immediate feedback.
+  - [ ] `/report`: Step-by-step guide for reporting cybercrime.
+- [ ] Review & Polish
+  - [ ] Ensure mobile and desktop responsive views work perfectly.
+  - [ ] Polish animations and interactions.

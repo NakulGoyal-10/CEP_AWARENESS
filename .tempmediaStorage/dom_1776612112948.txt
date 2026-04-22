@@ -1,0 +1,19 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (208,60)<a class='logo-container' href='index.html' />
+	[1] (82,60)<i  />
+	[2] (248,60)<div >Cyber />
+		[3] (312,60)<span >Save />
+[4] (823,60)<select id='lang-toggle' />
+Protect Your Digital Life
+Learn how to stay safe from online fraud, fake calls, and UPI scams.
+[5] (500,754)<a class='btn primary' href='learn.html' />
+	[6] (376,754)<i  />
+	[7] (526,754)<span >Start Learning />
+[8] (500,851)<a class='btn danger' href='report.html' />
+	[9] (335,851)<i  />
+	[10] (526,851)<span >Report Fraud (1930) />
+
+</current_dom>

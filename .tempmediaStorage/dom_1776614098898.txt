@@ -1,0 +1,19 @@
+[0] (101,48)<a class='logo-container' href='index.html' />
+	[1] (60,48)<i  />
+	[2] (114,48)<div >Cyber />
+		[3] (135,48)<span >Save />
+[4] (436,48)<a href='index.html'>Home />
+[5] (479,48)<a href='learn.html'>Learn />
+[6] (519,48)<a href='quiz.html'>Quiz />
+[7] (562,48)<a href='report.html'>Report />
+[8] (887,48)<select id='lang-toggle' />
+[9] (942,48)<button aria-label='Toggle Light/Dark Theme' class='theme-toggle' id='theme-toggle-btn' />
+	[10] (942,48)<i  />
+Protect Your Digital Life
+Learn how to stay safe from online fraud, fake calls, and UPI scams.
+[11] (416,843)<a class='btn primary' href='learn.html' />
+	[12] (376,843)<i  />
+	[13] (425,843)<span >Start Learning />
+[14] (570,843)<a class='btn danger' href='report.html' />
+	[15] (516,843)<i  />
+	[16] (578,843)<span >Report Fraud (1930) />

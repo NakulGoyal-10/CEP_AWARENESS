@@ -1,0 +1,19 @@
+# Testing CyberSave App
+
+## Plan
+- [ ] Navigate to http://localhost:8000/
+- [ ] Evaluate the home page (UI/UX)
+- [ ] Test language toggle (English <-> Hindi)
+- [ ] Navigate to the Learn page
+- [ ] Navigate to the Quiz page
+- [ ] Try answering a quiz question
+- [ ] Test responsiveness (375px width)
+- [ ] Final summary of visuals and functionality
+
+## Findings
+- Home Page:
+- Language Toggle:
+- Learn Page:
+- Quiz Page:
+- Quiz Functionality:
+- Responsiveness:

@@ -1,0 +1,26 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (101,48)<a class='logo-container' href='index.html' />
+	[1] (60,48)<i  />
+	[2] (114,48)<div >Cyber />
+		[3] (135,48)<span >Save />
+[4] (436,48)<a href='index.html'>Home />
+[5] (479,48)<a href='learn.html'>Learn />
+[6] (519,48)<a href='quiz.html'>Quiz />
+[7] (562,48)<a href='report.html'>Report />
+[8] (887,48)<select id='lang-toggle' />
+[9] (942,48)<button aria-label='Toggle Light/Dark Theme' class='theme-toggle' id='theme-toggle-btn' />
+	[10] (942,48)<i  />
+Cyber Fraud Reporting Center
+Fill out the details of your incident here. We will compile an action plan for you to use when calling authorities.
+[11] (500,443)<label >Type of Scam />
+[12] (500,505)<select id='r-type' />
+[13] (500,588)<label >Amount Lost (₹) - Enter 0 if none />
+[14] (500,649)<input id='r-amount' placeholder='0' />
+[15] (500,732)<label >Date of Incident />
+[16] (500,794)<input id='r-date' />
+[17] (500,878)<label >Brief Description (What happened?) />
+
+</current_dom>

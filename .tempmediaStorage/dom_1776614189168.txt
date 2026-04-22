@@ -1,0 +1,29 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (101,48)<a class='logo-container' href='index.html' />
+	[1] (60,48)<i  />
+	[2] (114,48)<div >Cyber />
+		[3] (135,48)<span >Save />
+[4] (436,48)<a href='index.html'>Home />
+[5] (479,48)<a href='learn.html'>Learn />
+[6] (519,48)<a href='quiz.html'>Quiz />
+[7] (562,48)<a href='report.html'>Report />
+[8] (887,48)<select id='lang-toggle' />
+[9] (942,48)<button aria-label='Toggle Light/Dark Theme' class='theme-toggle' id='theme-toggle-btn' />
+	[10] (942,48)<i  />
+Type of Scam
+[11] (500,113)<select id='r-type' />
+[12] (500,197)<label >Amount Lost (₹) - Enter 0 if none />
+[13] (500,258)<input id='r-amount' placeholder='0' />
+[14] (500,341)<label >Date of Incident />
+[15] (500,403)<input id='r-date' />
+[16] (500,487)<label >Brief Description (What happened?) />
+[17] (500,589)<textarea id='r-desc' placeholder='Brief Description (What happened?)' />
+[18] (500,737)<button class='btn primary' />
+	[19] (420,737)<i  />
+	[20] (508,737)<span >Generate Report Action Plan />
+Created for Digital Safety & Awareness. Stay Vigilant.
+
+</current_dom>

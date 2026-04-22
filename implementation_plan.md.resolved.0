@@ -1,0 +1,44 @@
+# Cyber Safety & Digital Awareness Platform
+
+A professional, fully functional, and highly accessible educational web platform designed to teach cyber safety, with a specific focus on users from rural areas. The design will prioritize simplicity, clarity, large typography, and straightforward navigation.
+
+## User Review Required
+
+> [!IMPORTANT]
+> Because this is intended for rural populations, I propose focusing heavily on **Financial Fraud (UPI/Bank scams)** and **Fake SMS/Calls**, as these are the most common threats. We will design the interface to be extremely simple and clear. Please review the Tech Stack and feature list below. Does this align with your vision?
+
+## Proposed Changes
+
+### Project Setup
+- Initialize a new React project using **Vite** in `C:\Users\Nakul Goyal\.gemini\antigravity\scratch\cyber-safety-awareness`.
+- **Note:** Since this is a new project, it will be placed in the scratch directory.
+
+### Features & Architecture
+- **Home Page (`/`)**: A welcoming screen with an emergency helpline banner (e.g., Cyber Crime Number), a clear call to action, and quick links.
+- **Learn Modules (`/learn`)**: Educational cards covering:
+  - Bank/UPI Fraud Prevention
+  - Fake Calls & SMS (Phishing)
+  - Password & Account Security
+  - Social Media Safety
+- **Interactive Quiz (`/quiz`)**: A working, simple quiz that tests the user's knowledge through scenario-based questions (e.g., "You received an SMS saying your power will be cut off. What do you do?").
+- **Reporting Guide (`/report`)**: A clear, step-by-step guide on what to do if someone becomes a victim of cyber fraud. 
+
+### Styling & Aesthetics
+- **Vanilla CSS**: Clean, responsive, and maintainable styles without complex frameworks.
+- **Aesthetic**: A premium, visually appealing feel with clear affordances to make it look highly professional, while maintaining large, legible text and high-contrast elements suitable for keeping it accessible. 
+- **Micro-animations**: Smooth hover effects and transitions to make the site feel alive.
+
+## Open Questions
+
+> [!CAUTION]
+> 1. Should we design this specifically with a mobile-first approach, assuming rural users will mostly access this on smartphones?
+> 2. Would you like the initial content to be in English, or should I structure the app to easily support multiple languages (like Hindi/regional languages)?
+
+## Verification Plan
+
+### Automated Tests
+- The app will be built and tested locally using `npm run dev` and validated to ensure UI elements are rendered correctly.
+- Responsiveness will be verified.
+
+### Manual Verification
+- You can preview the application in your browser to test the interactive quiz and user flows, ensuring it meets the "actual everything" requirement.

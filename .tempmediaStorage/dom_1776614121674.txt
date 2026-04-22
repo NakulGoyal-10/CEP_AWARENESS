@@ -1,0 +1,42 @@
+<current_dom_explanation>
+This is a temporary snapshot of the current page's DOM structure. The DOM will change if you navigate to or interact with another page. Use a tool like browser_get_dom to capture and preserve the DOM in your trajectory if needed for later reference.
+</current_dom_explanation>
+<current_dom>
+[0] (101,48)<a class='logo-container' href='index.html' />
+	[1] (60,48)<i  />
+	[2] (114,48)<div >Cyber />
+		[3] (135,48)<span >Save />
+[4] (436,48)<a href='index.html'>Home />
+[5] (479,48)<a href='learn.html'>Learn />
+[6] (519,48)<a href='quiz.html'>Quiz />
+[7] (562,48)<a href='report.html'>Report />
+[8] (887,48)<select id='lang-toggle' />
+[9] (942,48)<button aria-label='Toggle Light/Dark Theme' class='theme-toggle' id='theme-toggle-btn' />
+	[10] (942,48)<i  />
+UPI & Bank Frauds
+Never share your PIN. Receiving money does NOT require a PIN.
+Only enter PIN when sending money.
+Ignore QR codes sent by strangers.
+Fake Calls & SMS
+Scammers pretend to be from electricity board or bank.
+Disconnect threatening calls.
+Check official apps before paying overdue bills.
+Strong Passwords
+Use a mix of letters, numbers, and symbols.
+Do not use your name or phone number.
+Use a different password for every account.
+Fake Job Offers
+Scammers promise high-paying jobs but ask for a 'processing fee'.
+Legitimate companies NEVER ask for money to hire you.
+Do not click links offering 'Work from Home Data Entry' via SMS.
+Social Media Identity Theft
+Hackers clone accounts and ask friends for emergency money.
+Lock your profile to strangers.
+Call your friend physically to verify before sending money.
+Malicious Links & Apps
+Links promising free gifts or KYC updates actually install malware.
+Never install APKs sent over WhatsApp.
+Banks will never send a link to update KYC.
+Created for Digital Safety & Awareness. Stay Vigilant.
+
+</current_dom>
